@@ -68,6 +68,7 @@ that no endpoint can create yet.
 | `src/routes/` | one Hono router per resource: validation, auth, status codes |
 | `src/repos/` | queries, each taking a `Database` (or a transaction) |
 | `src/lib/errors.ts` | `HttpError` and the `{ error: { code, message, details? } }` contract |
+| `src/lib/validate.ts` | `validate(target, schema)`: Zod checks that fail with a 400 in the error shape |
 | `src/db/` | Kysely client and generated types |
 
 Throw `HttpError` for an expected failure. Unique violations become 409 and foreign-key violations
